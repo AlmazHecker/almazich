@@ -1,4 +1,5 @@
-# baseURL: "https://almazich.com/"
+baseURL: "almazhecker.github.io/almazich/"
+# comment out baseURL on dev mode.
 title: Almaz Altynbek uulu
 pagination:
   pagerSize: 5
